@@ -17,7 +17,7 @@ export const checkForOverlap = (roomId, date, startTime, endTime, excludeBooking
     // Simple time overlap check
     // TODO: Handle edge cases better (e.g., midnight crossover)
     if (
-      (startTime >= booking.startTime && startTime < booking.endTime) ||
+      (startTime >= booking.startTime && startTime <= booking.endTime) ||
       (endTime > booking.startTime && endTime <= booking.endTime) ||
       (startTime <= booking.startTime && endTime >= booking.endTime)
     ) {
